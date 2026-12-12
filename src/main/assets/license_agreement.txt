@@ -1,0 +1,76 @@
+These terms and conditions govern the use of the afrogebeya.com e-commerce platform operated by Afrogebeya Technologies PLC. You accept the terms and conditions by selecting “Agree” during registration or checkout immediately. If you don’t agree, select “Quit” and refrain from using the platform.
+1. Definitions
+
+    Customer/Buyer: any individual or entity purchasing products or services via afrogebeya.com.
+    Customer account: An account registered with a valid phone number, email, and password used to interact with sellers and receive services.
+    Vendor/Seller: Any licensed individual, business, or entity that has entered into an agreement with Afrogebeya Technologies PLC to sell goods or services.
+    Product Page: A unified catalog entry where identical, similar or different products from multiple sellers are displayed for customer comparison.
+    Escrow Account: A secure account (via Telebirr, bank, or other approved payment providers) where payments are held until buyer confirms receipt.
+    Standard Delivery: Delivery completed within 1–10 days depending on regional coverage.
+    Express Delivery: Delivery completed within 3–12 hours in Addis Ababa and regional cities for orders placed before 4 PM.
+    Telebirr/Mobile Money: Mobile money service integrated with afrogebeya.com for payment processing.
+    We / The Platform: afrogebeya.com operated by Afrogebeya Technologies PLC.
+    You: the user (either a customer or seller) accessing or transacting on afrogebeya.com.
+
+2. Acceptance of the Terms
+
+By registering and using the Afrogebeya Platform, you agree to comply with these Terms...
+3. Activation and Account Use
+
+To use Afrogebeya Platform you must be at least 18 years old, register with accurate info...
+4. Product availability and listing
+
+    Sellers are responsible for accurate product descriptions, pricing, images, and stock levels.
+    Duplicate products (same items listed by multiple sellers) will appear under a product page. Customers may choose vendors based on price, ratings, and delivery time.
+    Afrogebeya Platform may suspend or remove listings that are misleading, inaccurate, or violate prohibited-item rules.
+    Availability may change at any time due to seller stock updates.
+
+5. Payments and Escrow
+
+    All payments are processed through the Afrogebeya Platform escrow system.
+    Buyers pay into escrow and funds are released to seller only after delivery confirmation or the expiry of the auto-confirmation period (5 days post-delivery)
+    Afrogebeya Platform deducts a platform commission and any applicable transaction fees before payout.
+    Refunds are issued to the buyer’s original payment method in cases of seller cancellation, non-delivery, or successful dispute resolution in favor of the buyer.
+
+6. Shipping and delivery
+
+    Sellers must ship products within the promised timeframe (standard or express).
+    Standard Delivery: 1 day within the same city, 1–10 days cross regional.
+    Express Delivery: Within 2–12 hours in Addis Ababa and regional cities if ordered before 4 PM.
+    Customers must provide accurate delivery addresses. Afrogebeya.com is not liable for failed deliveries due to incorrect addresses.
+    Uncollected items will incur 1% daily storage fees max 500 ETB after 5 days post-delivery. Afrogebeya Platform reserves the right to dispose of unclaimed goods.
+
+7. Returns and Refunds
+
+    Non-perishable items: returnable within 7 days of receipt if defective, damaged, wrong items or without reason.
+    Perishable items: non-returnable unless spoiled at the time of delivery.
+    Products must be returned in original packaging and condition.
+    Buyer bears return shipping costs unless the error is vendor-related.
+    If sellers fail to resolve return requests within 48 hours, Afrogebeya Platform will step in and may impose penalties.
+
+8. Disputes and Negotiation
+
+    Non-delivery
+    Wrong items
+    Seller misconduct
+    Damaged product
+
+Afrogebeya.com provides a dispute resolution center to mediate. Outcomes may include refund approval, replacement shipment, seller penalties (warning, fines, suspension). Fraudulent customers (false claims, abuse of returns) may be blacklisted.
+9. Privacy and user conduct
+
+    Afrogebeya Platform collects and uses customer/seller data to improve services, in compliance with data privacy laws.
+    Users must not engage in fraudulent or illegal activities; must not upload prohibited products (weapons, illegal drugs, counterfeit goods, culturally sensitive items); must respect platform rules and other users.
+    Violation may result in account suspension, fines, or legal action.
+
+10. Intellectual property and liability
+
+    All Afrogebeya trademarks, platform content, and branding belongs to Afrogebeya Technologies PLC.
+    Sellers retain ownership of their product data but grant Afrogebeya the right to display and market products on the platform.
+    Afrogebeya only takes responsibility for the transaction within its control but is not liable for indirect, incidental, or consequential damages caused by any other platform.
+
+11. Governing Law
+
+    These terms are governed by the laws of Ethiopia.
+    Dispute shall first be attempted through negotiation and mediation via Afrogebeya Platform dispute resolution center.
+    If unresolved, dispute will be preferred to Ethiopian courts with proper jurisdiction.
+    Afrogebeya is not liable for non-performance due to force majeure events (Natural disasters, war, strikes, system outages).

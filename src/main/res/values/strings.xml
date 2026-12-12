@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Afrogebeya App</string>
+    <string name="afrogebeya_logo">Afrogebeya Logo</string>
+    <string name="afrogebeya">Afrogebeya</string>
+    <string name="your_multi_vendor_e_commerce_marketplace">YOUR MULTI-VENDOR E-COMMERCE MARKETPLACE</string>
+    <string name="connecting_to_afrogebeya">Connecting to Afrogebeya…</string>
+    <string name="welcome_to_afrogebeya">Welcome to Afrogebeya</string>
+    <string name="i_have_read_and_agree_to_the_license_agreement_amp_terms"><![CDATA[I have read and agree to the License Agreement & Terms]]></string>
+    <string name="agree_and_continue">Agree and Continue</string>
+</resources>

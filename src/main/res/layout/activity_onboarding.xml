@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome_to_afrogebeya"
+        android:textColor="@android:color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#1E293B"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <!-- Added an ID here so we can load text into it dynamically -->
+        <TextView
+            android:id="@+id/tvLicenseContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#94A3B8"
+            android:textSize="14sp"/>
+    </ScrollView>
+
+    <CheckBox
+        android:id="@+id/cbAcceptLicense"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:buttonTint="@android:color/holo_blue_light"
+        android:minHeight="48dp"
+        android:text="@string/i_have_read_and_agree_to_the_license_agreement_amp_terms"
+        android:textColor="@android:color/white"
+        tools:ignore="VisualLintButtonSize" />
+
+    <Button
+        android:id="@+id/btnAgreeContinue"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/agree_and_continue"
+        android:enabled="false"
+        android:backgroundTint="@android:color/darker_gray"
+        android:textColor="@android:color/white"
+        tools:ignore="VisualLintButtonSize" />
+
+</LinearLayout>
